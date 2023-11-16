@@ -36,15 +36,16 @@ Fecha y hora de inicio de sesión: Lunes 30 de octubre 7:00 pm
 
 Asistentes:
 
-Luis Ángel Bernal Pérez
-Camilo Andres Tarazona Viana
-Diego Andres Avila Colmenares
+* Luis Ángel Bernal Pérez
+* Camilo Andres Tarazona Viana
+* Diego Andres Avila Colmenares
+
 Tema para abordar: División de Tareas
 
 Desarrollo: 
-Luis Ángel Bernal Pérez: Mininet
-Camilo Andres Tarazona Viana: Ajustes Topologia y estandar SNMP
-Diego Andres Avila Colmenares: Adelanto documentación y soporte de comunicación segura entre intranets.
+* Luis Ángel Bernal Pérez: Mininet
+* Camilo Andres Tarazona Viana: Ajustes Topologia y estandar SNMP
+* Diego Andres Avila Colmenares: Adelanto documentación y soporte de comunicación segura entre intranets.
 
 Reunión 2:
 
@@ -52,15 +53,16 @@ Fecha y hora de inicio de sesión: Miercoles 8 de noviembre 6:00 pm
 
 Asistentes:
 
-Luis Ángel Bernal Pérez
-Camilo Andres Tarazona Viana
-Diego Andres Avila Colmenares
+* Luis Ángel Bernal Pérez
+* Camilo Andres Tarazona Viana
+* Diego Andres Avila Colmenares
+
 Tema para abordar: Mostrar avances y principalmente tratar mininet
 
 Desarrollo: 
-Diego Andres Avila C: Instalación mininet y apoyo mininet
-Camilo Andres Tarazona Viana: Avances snmp y apoyo mininet
-Luis Ángel Bernal Pérez: Explicación avances mininet
+* Diego Andres Avila C: Instalación mininet y apoyo mininet
+* Camilo Andres Tarazona Viana: Avances snmp y apoyo mininet
+* Luis Ángel Bernal Pérez: Explicación avances mininet
 
 Reunión 3:
 
@@ -68,16 +70,16 @@ Fecha y hora de inicio de sesión: Miercoles 15 de noviembre 8:oo pm
 
 Asistentes:
 
-Camilo Andres Tarazona Viana
-Diego Andres Avila Colmenares
-Luis Ángel Bernal Pérez
+* Camilo Andres Tarazona Viana
+* Diego Andres Avila Colmenares
+* Luis Ángel Bernal Pérez
 
 Tema para abordar: Estandar snmp, soporte de comunicacion segura y mininet funcionando
 
 Desarrollo: 
-Diego Andres Avila Colmenares: Realización de validaciones de IPsec
-Camilo Andres Tarazona Viana: Realización de validaciones de snmp
-Luis Ángel Bernal Pérez: Realización de validaciones en mininet
+* Diego Andres Avila Colmenares: Realización de validaciones de IPsec
+* Camilo Andres Tarazona Viana: Realización de validaciones de snmp
+* Luis Ángel Bernal Pérez: Realización de validaciones en mininet
 
 
 # Referencias
