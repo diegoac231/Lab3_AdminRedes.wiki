@@ -79,6 +79,8 @@ Pero si desde http
 
 ### Conclusiones
 
+Para esta parte del proyecto se requeria la implementacion del protocolo snmp para la gestion de dispotivos dentro de una intranet. Se creo un servidor snmp dentro de cada router que permitia obtener informacion y modificar numeros MIB de dispositivos y para que solo la subred internal usara el servicio se implementaron listas de acceso para controlar el trafico.
+
 Con esta practica se pudo afianzar conceptos pasados en los cuales se tuvo dificultades y permitio este importante acercamiento a IPV6 que dia a dia esta mas presente. La practica de EIGRP O OSPF son conceptos que aun cuestan llevar a la practica y se esperan ser dominados en un futuro.
 
 
