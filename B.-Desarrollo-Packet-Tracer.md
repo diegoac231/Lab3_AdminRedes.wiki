@@ -30,6 +30,8 @@ B) Para la configuración del soporte de comunicación segura entre Intranets...
 
 3) Validaciones 1a:
  A continuacion se muestra la interfaz del MIB browser de un PC dentro de la red Internal y se obtiene informacion sobre syslocation del router R1_BOG
+
+
 ![image](https://github.com/diegoac231/Lab3_AdminRedes/assets/125577841/409f1f1b-17da-4a28-a044-0774b2069c7e)
 
 Siendo 2001:1200:A5:1::1 la dirección del router se usó el método get para obtener información sobre dispositivo sobre ubicación. A continuación, se usará el método set para establecer una:
