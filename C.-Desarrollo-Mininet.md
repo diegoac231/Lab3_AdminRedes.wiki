@@ -42,29 +42,29 @@ C:\Users\Admin\Vagrant>dir
  Directorio de C:\Users\Admin\Vagrant dir
 
 
-13/11/2023  03:46 p. m.    <DIR>          .
+* 13/11/2023  03:46 p. m.    <DIR>          .
 
-13/11/2023  03:46 p. m.    <DIR>          ..
+* 13/11/2023  03:46 p. m.    <DIR>          ..
 
-13/11/2023  03:45 p. m.    <DIR>          boxes
+* 13/11/2023  03:45 p. m.    <DIR>          boxes
 
-13/11/2023  03:41 p. m.    <DIR>          data
+* 13/11/2023  03:41 p. m.    <DIR>          data
 
-13/11/2023  03:41 p. m.    <DIR>          gems
+* 13/11/2023  03:41 p. m.    <DIR>          gems
 
-13/11/2023  03:41 p. m.             1,675 insecure_private_key
+* 13/11/2023  03:41 p. m.             1,675 insecure_private_key
 
-13/11/2023  03:41 p. m.    <DIR>          insecure_private_keys
+* 13/11/2023  03:41 p. m.    <DIR>          insecure_private_keys
 
-13/11/2023  03:46 p. m.               245 plugins.json
+* 13/11/2023  03:46 p. m.               245 plugins.json
 
-13/11/2023  03:41 p. m.    <DIR>          rgloader
+* 13/11/2023  03:41 p. m.    <DIR>          rgloader
 
-13/11/2023  03:41 p. m.                 3 setup_version
+* 13/11/2023  03:41 p. m.                 3 setup_version
 
-13/11/2023  03:45 p. m.    <DIR>          tmp
+* 13/11/2023  03:45 p. m.    <DIR>          tmp
 
-13/11/2023  03:46 p. m.             3,465 Vagrantfile
+* 13/11/2023  03:46 p. m.             3,465 Vagrantfile
 
                4 archivos          5,388 bytes
 
