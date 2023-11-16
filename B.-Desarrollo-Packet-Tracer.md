@@ -6,6 +6,53 @@ Como es solicitado, esta tercera tercera entrega es con la continuación de la e
 Y como es solicitado en el primer numeral, se inicia con la modificación de la configuración de la topología con el estándar SNMP. Estándar de gestion de red para ambas "Intranets".
 
 Para tener un poco de contexto, este estandar es un protocolo basado en la IP (Internet Protocol) y de capa de aplicación, que permiter gestion de una manera efectiva una red por medio de intercambio de información en dispositivos habilitados para ello. Por lo tanto el paso a seguir es realizar la respectiva habilitación en cada intranet de los dispositivos presentes.
+1)	A) Para la configuración del protocolo estándar SNMP se utilizaron los siguientes comandos en los routers de cada intranet (Bogotá y Madrid)
+snmp-server community leer RO
+snmp-server community escribir RW
+
+estos habilitan la lectura (get) y escritura(set) de los dispositivos monitoreados
+
+Y para que solo los PCs pertenecientes a redes internas puedan acceder al protocolo se usa el siguiente comando dentro de la ACL asignada a la subinterfaz perteneciente a la vlan de invitados:
+
+deny udp any any eq snmp
+
+Lo que deniega cualquier Ip a usar snmp.
+
+B)…
+
+2)	No se requirieron más servicios
+3)	Validaciones 1ª:
+ 
+Siendo 2001:1200:A5:1::1 la dirección del router se usó el método get para obtener información sobre dispositivo sobre ubicación. A continuación, se usará el método set para establecer una:
+ 
+
+En este ejemplo se usó el método set para cambiar de valor de la ubicación de nulo a “Hello World!!!”
+
+
+4)…
+5) Validaciones conectividad
+Intervlan bogota
+ 
+
+Intervlan Madrid
+ 
+ Validacion conectividad Entre intranets (Bogota y Madrid) y tunneling
+ 
+
+
+Y finalmente validaciones pagina web en la zona DMZ
+
+Bogota:
+PCs se interno no pueden acceder desde http
+ 
+Pero si desde https
+ 
+
+Madrid:
+PCs de la subred invitados no pueden acceder desde https
+ 
+Pero si desde http
+
 
 ### Desarrollo
 
