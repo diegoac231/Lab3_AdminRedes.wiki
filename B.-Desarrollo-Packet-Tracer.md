@@ -1,8 +1,11 @@
 ### Introducción
-Teniendo en cuenta que la practica propuesta hace referencia a la implementación de seguridad en la topología trabajada en el semestre se inicia de la siguiente manera:
+Como es solicitado, esta tercera tercera entrega es con la continuación de la entrega #2 del corte pasado. Por lo tanto se inicia con la topologia de red que se ha venido trabajando:
 
+![image](https://github.com/diegoac231/Lab3_AdminRedes/assets/125577841/3f70a931-af3c-45c1-a46e-95b61653019a)
 
+Y como es solicitado en el primer numeral, se inicia con la modificación de la configuración de la topología con el estándar SNMP. Estándar de gestion de red para ambas "Intranets".
 
+Para tener un poco de contexto, este estandar es un protocolo basado en la IP (Internet Protocol) y de capa de aplicación, que permiter gestion de una manera efectiva una red por medio de intercambio de información en dispositivos habilitados para ello. Por lo tanto el paso a seguir es realizar la respectiva habilitación en cada intranet de los dispositivos presentes.
 
 ### Desarrollo
 
