@@ -126,9 +126,7 @@ Pero si desde http
 
 
 ### Conclusiones
+Con la finalización de este ultimo laboratorio, pudimos tener un acercamiento y por ende una experiencia a la hora de gestionar y proteger nuestras redes. Se logro la implementación del estandar SNMP y aunque no se pudo realizar con exito el VPN, tuvimos el aprendizaje a la hora de encarar estas solicitudes en cuanto a seguridad. Se afianzo el manejo de ACL, VLANs, servidores, entre otros elementos de CISCO PACKET TRACER y por ende de administración de redes.
 
-Para esta parte del proyecto se requeria la implementacion del protocolo snmp para la gestion de dispotivos dentro de una intranet. Se creo un servidor snmp dentro de cada router que permitia obtener informacion y modificar numeros MIB de dispositivos y para que solo la subred internal usara el servicio se implementaron listas de acceso para controlar el trafico.
-
-Con esta practica se pudo afianzar conceptos pasados en los cuales se tuvo dificultades y permitio este importante acercamiento a IPV6 que dia a dia esta mas presente. La practica de EIGRP O OSPF son conceptos que aun cuestan llevar a la practica y se esperan ser dominados en un futuro.
 
 
