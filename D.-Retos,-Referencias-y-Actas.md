@@ -111,3 +111,20 @@ Configuring SNMP Support. Cisco Documentation. Disponible en: https://tinyurl.co
 
 IPsec VPN. Cisco Documentation. Disponible en: https://tinyurl.com/yen94mm6
 
+https://www.cisco.com/c/es_mx/support/docs/routers/1700-series-modular-access-routers/71462-rtr-l2l-ipsec-split.html
+
+https://www.cisco.com/c/es_mx/support/docs/routers/1700-series-modular-access-routers/71462-rtr-l2l-ipsec-split.html
+
+https://www.youtube.com/watch?v=z-xZ21kRZGA
+
+https://www.youtube.com/watch?v=74IZia7lirc
+
+https://www.youtube.com/watch?v=-f3ziq0zl0E&t=286s
+
+https://community.cisco.com/t5/networking-knowledge-base/configuration-example-site-to-site-vpn-for-ipv6-ipsec/ta-p/3134857
+
+https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_conn_dplane/configuration/15-mt/sec-ipsec-data-plane-15-mt-book/ip6-ipsec-phase.html
+
+https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/sec_conn_dplane/configuration/15-mt/sec-ipsec-data-plane-15-mt-book/ip6-ipsec-phase.html
+
+https://community.cisco.com/t5/ipv6/configure-ipv6-ipsec-in-packet-tracer/td-p/4407370
