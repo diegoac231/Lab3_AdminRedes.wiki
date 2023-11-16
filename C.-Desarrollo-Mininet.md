@@ -21,7 +21,7 @@ C:\Users\Admin\Vagrant>set VAGRANT_DOTFILE_PATH=C:\Users\Admin\Vagrant
 
 C:\Users\Admin\Vagrant>echo %VAGRANT_HOME%
 
---C:\Users\Admin\Vagrant
+-C:\Users\Admin\Vagrant
 
 -C:\Users\Admin\Vagrant>vagrant box add ubuntu/focal64
 
