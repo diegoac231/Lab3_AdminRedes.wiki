@@ -1,5 +1,6 @@
 # Retos Presentados
 ## Packet Tracer
+El principal reto presentado en nuestro packet tracer, lo encontramos a la hora de realizar la "VPN" asignada, dado que a pesar que se dio una guia para abordar el ejercicio, al tener implementado IPV6, esta tendría que tener bastantes cambios. Al igual que no entendemos como las distintas guias de cisco, foros de redes y tutoriales en teoria el proceso funcionaba, en nuestro archivo no fue así.
 
 ## Mininet
 Dentro de los retos presentados para mininet encontramos como primer punto la instalación, ya que resulto sumamente difícil para nuestros computadores, 
