@@ -151,29 +151,44 @@ mininet> xterm h1 //Abre una interfaz de CLI al host1
 
 mininet> h1 ifconfig -a //Dice toda la configuracion de un host
 
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-mininet> exit
-vagrant@ubuntu-focal:~/tutorial-mininet$ sudo mn --topo linear,4 //Hace una topologia lineal
-con 4 host
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
 mininet> net //Dice todas las conexiones
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 mininet> exit
+
+vagrant@ubuntu-focal:~/tutorial-mininet$ sudo mn --topo linear,4 //Hace una topologia lineal
+
+con 4 host
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+mininet> exit
+
 vagrant@ubuntu-focal:~/tutorial-mininet$ sudo mn --topo tree,depth=2 //Hace una topologia 
+
 de arbol con profundidad 2
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 mininet> exit
+
 vagrant@ubuntu-focal:~/tutorial-mininet$ sudo mn --topo single //Hace una topología singular
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 mininet> exit
+
 vagrant@ubuntu-focal:~/tutorial-mininet$ sudo mn --topo single,5 //Hace una topología 
+
 singular con 5 hosts
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 ### Desarrollo
