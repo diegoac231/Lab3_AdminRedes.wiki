@@ -22,13 +22,62 @@ Por último y no menos importante, el reto más grande fue la codificación para
 
 resultados esperados, su intento fue sumamente complicado porque no entendimos desde un principio por dónde partir para empezar a desarrrollarlo, algo 
 
-que nos deja sumamente decepcionados, pero con las ganas de entender el por qué
+que nos deja sumamente decepcionados, pero con las ganas de entender el por qué.
 
 
 
 # Actas de Reunión
 
 
+### Actas De Reunión
+Reunion 1:
+
+Fecha y hora de inicio de sesión: Lunes 30 de octubre 7:00 pm
+
+Asistentes:
+
+Luis Ángel Bernal Pérez
+Camilo Andres Tarazona Viana
+Diego Andres Avila Colmenares
+Tema para abordar: División de Tareas
+
+Desarrollo: 
+Luis Ángel Bernal Pérez: Mininet
+Camilo Andres Tarazona Viana: Ajustes Topologia y estandar SNMP
+Diego Andres Avila Colmenares: Adelanto documentación y soporte de comunicación segura entre intranets.
+
+Reunión 2:
+
+Fecha y hora de inicio de sesión: Miercoles 8 de noviembre 6:00 pm
+
+Asistentes:
+
+Luis Ángel Bernal Pérez
+Camilo Andres Tarazona Viana
+Diego Andres Avila Colmenares
+Tema para abordar: Mostrar avances y principalmente tratar mininet
+
+Desarrollo: 
+Diego Andres Avila C: Instalación mininet y apoyo mininet
+Camilo Andres Tarazona Viana: Avances snmp y apoyo mininet
+Luis Ángel Bernal Pérez: Explicación avances mininet
+
+Reunión 3:
+
+Fecha y hora de inicio de sesión: Miercoles 15 de noviembre 8:oo pm
+
+Asistentes:
+
+Camilo Andres Tarazona Viana
+Diego Andres Avila Colmenares
+Luis Ángel Bernal Pérez
+
+Tema para abordar: Estandar snmp, soporte de comunicacion segura y mininet funcionando
+
+Desarrollo: 
+Diego Andres Avila Colmenares: Realización de validaciones de IPsec
+Camilo Andres Tarazona Viana: Realización de validaciones de snmp
+Luis Ángel Bernal Pérez: Realización de validaciones en mininet
 
 
 # Referencias
@@ -53,3 +102,10 @@ https://www.youtube.com/watch?v=1c_Vlbp6_YM
 https://developer.hashicorp.com/vagrant/install?product_intent=vagrant
 
 https://www.virtualbox.org/
+
+Configuring IP Access Lists. Cisco Documentation. Disponible en: https://tinyurl.com/y5nm62pl
+
+Configuring SNMP Support. Cisco Documentation. Disponible en: https://tinyurl.com/y9x6xzyh
+
+IPsec VPN. Cisco Documentation. Disponible en: https://tinyurl.com/yen94mm6
+
