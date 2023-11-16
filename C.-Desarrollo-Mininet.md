@@ -1,6 +1,8 @@
-### Introducción
+# Introducción
 
 ## Instalación:
+
+### Herramientas 
 
 Para la instalación de mininet haremos uso de 3 herramientas:
 
@@ -10,7 +12,7 @@ Para la instalación de mininet haremos uso de 3 herramientas:
 
 -Visual studio Code
 
-
+### Linea de comandos para para obtener Vagrantfile
 Una vez instalados en nuestra linea de comandos cmd ingresaremos lo siguiente:
 
 mkdir C:\Users\Admin\Vagrant
@@ -41,14 +43,9 @@ Verificamos que este corriento nuestro virtualbox:
 
 C:\Users\Admin\Vagrant>vagrant global-status
 
-id       name    provider   state   directory
-
-------------------------------------------------------------------------
-
-4263a02  default virtualbox running C:/Users/Admin/Vagrant
-
-
 Una vez activado y este funcionando activamos el comando ssh, hacemos unas pruebas con nano y salimos
+
+### Configuración ssh
 
 C:\Users\Admin\Vagrant>ssh
 
@@ -59,36 +56,125 @@ logout
 Connection to 127.0.0.1 closed.
 
 
-
 Vemos la configuracion para poder implementarlo en visual studio code:
 
 C:\Users\Admin\Vagrant>vagrant ssh-config
 
-Host default
+![img2](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/0048c87b-3f13-4ee0-a36f-ca7e80137c09)
 
-  HostName 127.0.0.1
-
-  User vagrant
-
-  Port 2222
-
-  UserKnownHostsFile /dev/null
-
-  StrictHostKeyChecking no
-
-  PasswordAuthentication no
-
-  IdentityFile C:/Users/Admin/Vagrant/machines/default/virtualbox/private_key
-
-  IdentitiesOnly yes
-
-  LogLevel FATAL
-
-  PubkeyAcceptedKeyTypes +ssh-rsa
-
-  HostKeyAlgorithms +ssh-rsa
+Pegamos nuestros datos y activamos nuestro navegador remoto
 
 ![img1](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/6c73d0d2-7182-490b-a647-b0734b1bbddc)
+
+Instalamos librerias básicas y actualizaciones:
+
+vagrant@ubuntu-focal:~$ sudo apt-get install mininet
+
+vagrant@ubuntu-focal:~$ sudo apt-get install git
+
+vagrant@ubuntu-focal:~$ sudo apt-get update
+
+vagrant@ubuntu-focal:~$ sudo apt update
+
+vagrant@ubuntu-focal:~$ sudo apt install python3
+
+vagrant@ubuntu-focal:~$ sudo apt update
+
+vagrant@ubuntu-focal:~$ sudo apt install python
+
+vagrant@ubuntu-focal:~$ sudo apt-get install python-tk
+
+vagrant@ubuntu-focal:~$ sudo apt update
+
+vagrant@ubuntu-focal:~$ sudo apt install -y git make
+
+vagrant@ubuntu-focal:~$ cd mininet/
+
+vagrant@ubuntu-focal:~$ git checkout -b mininet-2.3.0 2.3.0
+
+vagrant@ubuntu-focal:~/mininet$ sudo util/install.sh -a
+
+vagrant@ubuntu-focal:~/mininet$ cd ..
+
+vagrant@ubuntu-focal:~$ mininet/util/install.sh
+
+vagrant@ubuntu-focal:~$ git clone https://github.com/mininet/mininet
+
+vagrant@ubuntu-focal:~$ sudo mn --switch ovsbr --test pingall (Esto es para comprobar que esta funcionando)
+
+vagrant@ubuntu-focal:~$ /project-2/topos$ sudo mn -c // limpia las configuraciones de Mininet
+
+vagrant@ubuntu-focal:~$ sudo service openvswitch-switch restart //reinicia el servicio OpenvSwitch.
+
+vagrant@ubuntu-focal:~$ cat topology.py //Para ver el codigo python
+
+ vagrant@ubuntu-focal:~$ nano topology.py //Para editar el codigo python
+	Ctrl + O + enter //Guardar cambios
+	Ctrl + X //Salir del editor
+	En algunos casos, nano te pedirá confirmación para guardar los cambios. Responde "Y" (Sí) y presiona Enter
+
+vagrant@ubuntu-focal:~$ sudo mn --custom ./topology.py --topo tutorialTopology --switch ovsk --controller=remote,ip=127.0.0.1,port=6653
+
+### Verificación funcionamiento: 
+
+![img3](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/9bf50f54-6cf7-4a27-b1c0-c9d6958bc107)
+
+### Comandos básicos
+
+mininet> net //Ver todas las conexiones entre hosts
+
+mininet> links // Conexiones entre cada uno de los dispositivos
+
+mininet> help //Te dice los comandos basicos
+
+mininet> nodes //Te dice los nodos conectados
+
+mininet> dump //Nos dice los nodos y más profundidad de eso
+
+mininet> h1 ps -a //Lista de procesos a h1
+
+mininet> h1 ping -c 1 h2 //Le transmite h1 a h2 un paquete y ve el ping
+
+mininet> h1 ping -c 5 h8 //Le transmite 5 paquetes de h1 a h8 y ve el ping
+
+mininet> pingall //Hace ping a todos 
+
+mininet> ping pair //Conexion entre dos
+
+mininet> link s1 h1 down //Desactiva la conexion entre host1 y switch1
+
+mininet> link s1 h1 up //Activa
+
+mininet> iperf //Permite ver el ancho de banda
+
+mininet> xterm h1 //Abre una interfaz de CLI al host1
+
+mininet> h1 ifconfig -a //Dice toda la configuracion de un host
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+mininet> exit
+vagrant@ubuntu-focal:~/tutorial-mininet$ sudo mn --topo linear,4 //Hace una topologia lineal
+con 4 host
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+mininet> net //Dice todas las conexiones
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+mininet> exit
+vagrant@ubuntu-focal:~/tutorial-mininet$ sudo mn --topo tree,depth=2 //Hace una topologia 
+de arbol con profundidad 2
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+mininet> exit
+vagrant@ubuntu-focal:~/tutorial-mininet$ sudo mn --topo single //Hace una topología singular
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+mininet> exit
+vagrant@ubuntu-focal:~/tutorial-mininet$ sudo mn --topo single,5 //Hace una topología 
+singular con 5 hosts
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 ### Desarrollo
 
