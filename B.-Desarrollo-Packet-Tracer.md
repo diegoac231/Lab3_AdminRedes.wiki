@@ -3,22 +3,27 @@ Como es solicitado, esta tercera tercera entrega es con la continuación de la e
 
 ![image](https://github.com/diegoac231/Lab3_AdminRedes/assets/125577841/3f70a931-af3c-45c1-a46e-95b61653019a)
 
-Y como es solicitado en el primer numeral, se inicia con la modificación de la configuración de la topología con el estándar SNMP. Estándar de gestion de red para ambas "Intranets".
+1. Y como es solicitado en el primer numeral, se inicia con la modificación de la configuración de la topología con el estándar SNMP. Estándar de gestion de red para ambas "Intranets".
 
 Para tener un poco de contexto, este estandar es un protocolo basado en la IP (Internet Protocol) y de capa de aplicación, que permiter gestion de una manera efectiva una red por medio de intercambio de información en dispositivos habilitados para ello. Por lo tanto el paso a seguir es realizar la respectiva habilitación en cada intranet de los dispositivos presentes.
-1)	A) Para la configuración del protocolo estándar SNMP se utilizaron los siguientes comandos en los routers de cada intranet (Bogotá y Madrid)
-snmp-server community leer RO
-snmp-server community escribir RW
 
-estos habilitan la lectura (get) y escritura(set) de los dispositivos monitoreados
+A) Para la configuración del protocolo estándar SNMP se utilizaron los siguientes comandos en los routers de cada intranet (Bogotá y Madrid)
+* snmp-server community leer RO
+* snmp-server community escribir RW
 
-Y para que solo los PCs pertenecientes a redes internas puedan acceder al protocolo se usa el siguiente comando dentro de la ACL asignada a la subinterfaz perteneciente a la vlan de invitados:
+Estos realizan la habilitación de la lectura (get) y escritura(set) de los dispositivos monitoreados.
 
-deny udp any any eq snmp
+Y para que solo los PCs pertenecientes a redes internas puedan acceder al protocolo se usa el siguiente comando dentro de la ACL (Acces Control List) asignada a la subinterfaz perteneciente a la vlan de invitados:
+
+* deny udp any any eq snmp
 
 Lo que deniega cualquier Ip a usar snmp.
 
-B)…
+A continuación su respectiva validación:
+
+![image](https://github.com/diegoac231/Lab3_AdminRedes/assets/125577841/409f1f1b-17da-4a28-a044-0774b2069c7e)
+
+B) Para la configuración del soporte de comunicación segura entre Intranets...
 
 2)	No se requirieron más servicios
 3)	Validaciones 1ª:
