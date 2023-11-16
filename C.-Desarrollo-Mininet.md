@@ -203,6 +203,7 @@ sudo mn --custom ./topology.py --topo tutorialTopology --switch ovsk --controlle
 
 ### Desarrollo
 Para el desarrollo de esta práctica, se hizo clonación del repositorio propuesto:
+![img7](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/a8df071a-ed5a-44e7-be83-ffa5f715503c)
 
 cd ~/
 
