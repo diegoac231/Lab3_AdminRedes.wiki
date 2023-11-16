@@ -40,7 +40,7 @@ En este ejemplo se usó el método set para cambiar de valor de la ubicación de
 
 4) Validaciones 1b:
 
-5) Validaciones conectividad
+5) Validaciones conectividad entre los nodos terminales de cada Intranet.
 Intervlan bogota
  
 ![image](https://github.com/diegoac231/Lab3_AdminRedes/assets/125577841/0ac5c870-9450-48e7-859d-d0fa8a0c8f3d)
