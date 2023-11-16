@@ -1,6 +1,6 @@
 ### Introducción
 
-Instalación:
+## Instalación:
 Para la instalación de mininet haremos uso de 3 herramientas:
 -Vagrant
 -Virtual box
@@ -67,7 +67,7 @@ Host default
   PubkeyAcceptedKeyTypes +ssh-rsa
   HostKeyAlgorithms +ssh-rsa
 
-
+![image](https://github.com/diegoac231/Lab3_AdminRedes/assets/125577841/3f70a931-af3c-45c1-a46e-95b61653019a)
 
 ### Desarrollo
 
