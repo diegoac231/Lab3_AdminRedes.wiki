@@ -222,10 +222,49 @@ Dentro de cada directorio vamos a encontrar los respectivos archivos que vamos a
 
 ![img5](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/1c1bcb18-4331-4e46-8a00-dcd5ea725094)
 
+Dentro de este mismo se le agregaron principalmente algunas modificaciones al switch cores21, dando todas las implementaciones solicitadas para  bloquear
+
+todo el tráfico IP de hnotrust1 a serv1, permitir que los hosts habituales ( h10 , h20 , etc.) se comuniquen con hnotrust1 e impedir que Internet 
+
+descubra nuestras direcciones IP internas, queremos bloquear todo el tráfico ICMP desde hnotrust1 a los hosts habituales ( h10 , h20 , etc.) y serv1.
+
+![cores21implementado](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/4c06058a-13ef-48a5-8e71-698c9cf28d42)
+
+Con las siguientes configuraciones:
+Bloquear todo el tráfico IP de hnotrust1 a serv1
+![bloqueoTraficoTrustServer](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/fa594193-7247-42dc-a534-3f6176c8d0e4)
+
+Permitir que los hosts habituales
+![permitirTraficoHosts](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/7bce0424-2ab1-466b-b9cc-e12160fe75ac)
+
+Bloqueo Internet
+![bloqueoICMP](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/e8bd77eb-96a2-41b5-8469-d64f90399ef7)
+
+
+
 #### Archivo de topología
 ![img6](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/1ec8c9aa-d5f6-448d-8fed-bac29ceec37c)
 
+Dentro de esta topología, una vez implementados nuestros códigos obtuvimos estos resultados
+Links:
+![links](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/8abd6300-8cf8-4377-b9e2-ccc9284dd4c8)
 
+Net:
+![net](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/257b8985-487c-47e8-b700-3f427bd4cd6d)
+
+Pingall:
+![pingall](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/1f925eb9-94bd-4a97-a503-a78a961d845d)
+ 
 
 
 ### Conclusiones
+
+Tras la elaboración de este trabajo, nos pudimos dar cuenta de las configuraciones básicas para el uso de mininet, además de retroalimentar nuestros 
+
+conocimientos sobre linux y python, sin embargo, los resultados no fueron los esperados, esto debido a que en la red empresarial propuesta no se pudieron 
+
+cumplir los retos, ya que si bien podiamos ver los comandos básicos entre hosts, switches y servidor, los resultados que arrojaban en cuestiones de 
+
+conexión, no fueron los  establecidos, dejandonos con muchas preguntas sobre la implementación que se hizo y sobre los posibles fallos que se tuvieron. 
+
+
