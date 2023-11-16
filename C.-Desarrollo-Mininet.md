@@ -191,7 +191,38 @@ singular con 5 hosts
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+cat topology.py //Para ver el codigo python
+
+nano topology.py //Para editar el codigo python
+	Ctrl + O + enter //Guardar cambios
+	Ctrl + X //Salir del editor
+	En algunos casos, nano te pedirá confirmación para guardar los cambios. Responde "Y" (Sí) y presiona Enter
+
+sudo mn --custom ./topology.py --topo tutorialTopology --switch ovsk --controller=remote,ip=127.0.0.1,port=6653
+
+
 ### Desarrollo
+Para el desarrollo de esta práctica, se hizo clonación del repositorio propuesto:
+
+cd ~/
+
+git clone https://gitlab.cs.washington.edu/561p-course-staff/project-2-starter project-2
+
+Una vez clonado creamos sus enlaces:
+
+cd /home/vagrant/project-2
+
+./bootstrap-p2.sh
+
+![img4](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/54cdfd5b-5ea2-49f1-a08e-6dbbc9149c82)
+
+Dentro de cada directorio vamos a encontrar los respectivos archivos que vamos a trabajar:
+#### Archivo esqueleto
+
+![img5](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/1c1bcb18-4331-4e46-8a00-dcd5ea725094)
+
+#### Archivo de topología
+![img6](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/1ec8c9aa-d5f6-448d-8fed-bac29ceec37c)
 
 
 
