@@ -1,14 +1,33 @@
-### Retos Presentados
+# Retos Presentados
+## Packet Tracer
+
+## Mininet
+Dentro de los retos presentados para mininet encontramos como primer punto la instalación, ya que resulto sumamente difícil para nuestros computadores, 
+
+esto debido a que se quedaba gran parte del tiempo totalmente estatico en la parte de vagrant up, indicando que se estaban cargando las llaves de acceso. 
+
+Esto nos genero que en repetidas ocasiones tuvieramos un tiempo muerto de 1 a 2 horas aproximadamente porque simplemente no lo permitia, adicionalmente,
+ 
+nos paso que a la hora de instalar los comandos básicos para su ejecución, el orden de sus factores importara demasiado, ya que hasta la clonación de 
+
+repositorios de ejemplo o el de nuestra red empresarial propuesta, no fuera instalada.
+
+Por otro lado, otra de las dificultades que presentamos fue al momento de la comprensión de los comandos, si bien se entiende que se trata de linux en
+
+colaboración de algunos comandos de python, resultó un poco incomprensible al momento del primer encuentro, ya que en los tutoriales no dejan muy en
+
+claro cosas tan sencillas como que si se hace uso de Midiedit, o como es la conexión o edición de los códigos fuentes.
+
+Por último y no menos importante, el reto más grande fue el entendimiento 
+
+
+
+# Actas de Reunión
 
 
 
 
-### Actas de Reunión
-
-
-
-
-### Referencias
+# Referencias
 https://mininet.org/
 
 https://courses.cs.washington.edu/courses/csep561/22sp/projects/project2/
