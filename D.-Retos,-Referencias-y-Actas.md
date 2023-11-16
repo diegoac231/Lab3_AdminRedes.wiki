@@ -18,7 +18,11 @@ colaboración de algunos comandos de python, resultó un poco incomprensible al 
 
 claro cosas tan sencillas como que si se hace uso de Midiedit, o como es la conexión o edición de los códigos fuentes.
 
-Por último y no menos importante, el reto más grande fue el entendimiento 
+Por último y no menos importante, el reto más grande fue la codificación para que hubiera el intercambio de paquetes, ya que aunque no se obtuvieron los
+
+resultados esperados, su intento fue sumamente complicado porque no entendimos desde un principio por dónde partir para empezar a desarrrollarlo, algo 
+
+que nos deja sumamente decepcionados, pero con las ganas de entender el por qué
 
 
 
