@@ -24,7 +24,54 @@ Y para que solo los PCs pertenecientes a redes internas puedan acceder al protoc
 
 Lo que deniega cualquier Ip a usar snmp.
 
-B) Para la configuración del soporte de comunicación segura entre Intranets...
+B) Para la configuración del soporte de comunicación segura entre Intranets. La pagina de CISCO nos proporciona una guía para realizar esta "VPN" llamada "Configuración de un túnel IPSec entre routers con subredes LAN duplicadas." Sin embargo, la guia presentada muestra un ejemplo unicamente con IPv4, por lo que para nuestra red con IPv6 surgira distintos cambios.
+
+Esencialmente se compone de tres elementos 
+* IKE
+* Ipsec 
+* Encrypt traffic (ISAKMP)
+
+Para IKE se utilizara los siguientes comandos.
+
+* R1_BOG#conf t
+* Enter configuration commands, one per line.  End with CNTL/Z.
+* R1_BOG(config)#crypto isakmp policy 10
+* R1_BOG(config-isakmp)#encryption 3des
+* R1_BOG(config-isakmp)#group 2
+* R1_BOG(config-isakmp)#authentication pre-share
+* R1_BOG(config-isakmp)#exit
+Esta configuración se realiza de igual manera en R2_MADRID y se establece la misma constraseña con la dirección, sin embargo, en nuestro caso al colocar nuestra dirección IPv6 no reconoce el comando cuando en los diversos foros y paginas si lo hacen.
+R1_BOG(config)#crypto isakmp key 0 ipsecvpn address ipv6 2001:1200:A5::/48
+
+Se continua con la configuración del IPsec
+
+* R1_BOG(config)#crypto ipsec transform-set ipv6_tran esp-3des esp-sha-hmac
+* R1_BOG(cfg-crypto-trans)#mode tunnel
+* R1_BOG(cfg-crypto-trans)#exit
+* R1_BOG(config)#crypto ipsec profile ipv6_ipsec_pro ……(This transform set need to bind in VTI step4)
+* R1_BOG(ipsec-profile)#set transform-set ipv6_tran
+* R1_BOG(ipsec-profile)#exit
+
+y finalizamos con el perfil ISAKMP para IPv6 y tunel ipsec con el contabamos desde el esquema.
+
+* R1_BOG(config)#crypto isakmp profile 3des
+* % A profile is deemed incomplete until it has match identity statements
+* R1_BOG(conf-isa-prof)#self-identity address ipv6
+* R1_BOGconf-isa-prof)#match identity address ipv6 2001:1200:A5:1::1
+* R1_BOG(conf-isa-prof)#keyring default
+* R1_BOG(conf-isa-prof)# exit
+* R1_BOG(config)#
+
+* R1_BOG(config)#int tunnel 1
+* R1_BOG(config-if)#ipv6 enable
+* R1_BOG(config-if)#ipv6 address 2001:1200:A5:1::1
+* R1_BOG(config-if)#tunnel source 1001::1/64
+* R1_BOG(config-if)#tunnel destination 1001::2/64
+* R1_BOG(config-if)#tunnel mode ipsec ipv6
+* R1_BOG(config-if)#tunnel protection ipsec profile ipv6_ipsec_pro
+* *Mar  1 01:32:30.907: %CRYPTO-6-ISAKMP_ON_OFF: ISAKMP is ON
+* R1_BOG(config-if)#exit
+
 
 2) Para la realización del laboratorio. No se vio la necesidad de implementar mas servicios.
 
@@ -40,7 +87,6 @@ Siendo 2001:1200:A5:1::1 la dirección del router se usó el método get para ob
 
 En este ejemplo se usó el método set para cambiar de valor de la ubicación de nulo a “Hello World!!!”
 
-4) Validaciones 1b:
 
 5) Validaciones conectividad entre los nodos terminales de cada Intranet.
 Intervlan bogota
