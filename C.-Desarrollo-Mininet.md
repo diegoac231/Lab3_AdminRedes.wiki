@@ -21,7 +21,7 @@ C:\Users\Admin\Vagrant>set VAGRANT_DOTFILE_PATH=C:\Users\Admin\Vagrant
 
 C:\Users\Admin\Vagrant>echo %VAGRANT_HOME%
 
--C:\Users\Admin\Vagrant
+--C:\Users\Admin\Vagrant
 
 -C:\Users\Admin\Vagrant>vagrant box add ubuntu/focal64
 
@@ -33,42 +33,6 @@ C:\Users\Admin\Vagrant>echo %VAGRANT_HOME%
 Verificamos que se encuentre el Vagrantfile: 
 
 C:\Users\Admin\Vagrant>dir
-
- El volumen de la unidad C es Windows
-
- El número de serie del volumen es: E640-AF02
-
-
- Directorio de C:\Users\Admin\Vagrant dir
-
-
-* 13/11/2023  03:46 p. m.    <DIR>          .
-
-* 13/11/2023  03:46 p. m.    <DIR>          ..
-
-* 13/11/2023  03:45 p. m.    <DIR>          boxes
-
-* 13/11/2023  03:41 p. m.    <DIR>          data
-
-* 13/11/2023  03:41 p. m.    <DIR>          gems
-
-* 13/11/2023  03:41 p. m.             1,675 insecure_private_key
-
-* 13/11/2023  03:41 p. m.    <DIR>          insecure_private_keys
-
-* 13/11/2023  03:46 p. m.               245 plugins.json
-
-* 13/11/2023  03:41 p. m.    <DIR>          rgloader
-
-* 13/11/2023  03:41 p. m.                 3 setup_version
-
-* 13/11/2023  03:45 p. m.    <DIR>          tmp
-
-* 13/11/2023  03:46 p. m.             3,465 Vagrantfile
-
-               4 archivos          5,388 bytes
-
-               8 dirs  754,355,322,880 bytes libres
 
 
 C:\Users\Admin\Vagrant>vagrant up
@@ -124,8 +88,7 @@ Host default
 
   HostKeyAlgorithms +ssh-rsa
 
-
-![image](https://github.com/diegoac231/Lab3_AdminRedes/assets/125577841/3f70a931-af3c-45c1-a46e-95b61653019a)
+![img1](https://github.com/diegoac231/Lab3_AdminRedes/assets/101238265/6c73d0d2-7182-490b-a647-b0734b1bbddc)
 
 ### Desarrollo
 
